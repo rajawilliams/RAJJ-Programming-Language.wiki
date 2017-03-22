@@ -1,1 +1,1 @@
-Tip : You can use comments ('#') to make your code more accessible.
+Tip : Use `while` loops.
